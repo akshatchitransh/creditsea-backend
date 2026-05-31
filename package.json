@@ -1,15 +1,27 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "��#\u0000 \u0000C\u0000r\u0000e\u0000d\u0000i\u0000t\u0000S\u0000e\u0000a\u0000_\u0000A\u0000s\u0000s\u0000i\u0000g\u0000n\u0000m\u0000e\u0000n\u0000t\u0000\r\u0000 \u0000",
   "main": "index.js",
+  "type":"module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc -b",
+    "start": "node ./dist/server.js",
+    "dev": "tsc -b && node ./dist/server.js",
+    "seed": "tsc -b && node ./dist/seeds/seed.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akshatchitransh/CreditSea_Assignment.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  
+  "bugs": {
+    "url": "https://github.com/akshatchitransh/CreditSea_Assignment/issues"
+  },
+  "homepage": "https://github.com/akshatchitransh/CreditSea_Assignment#readme",
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",

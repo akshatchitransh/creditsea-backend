@@ -1,0 +1,1 @@
+{"version":3,"file":"bre.service.d.ts","sourceRoot":"","sources":["../../src/services/bre.service.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,cAAc,EAAE,MAAM,8BAA8B,CAAC;AAE9D,UAAU,QAAQ;IAChB,GAAG,EAAE,IAAI,CAAC;IAEV,aAAa,EAAE,MAAM,CAAC;IAEtB,GAAG,EAAE,MAAM,CAAC;IAEZ,cAAc,EAAE,cAAc,CAAC;CAChC;AAED,eAAO,MAAM,WAAW,GAAI,MAAM,QAAQ;;;CAuDzC,CAAC"}
